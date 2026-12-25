@@ -8,9 +8,9 @@
 
 A portable C driver and photo frame demo for the OSPTEK EPD037A02. [Read the English build and porting guide](README.en.md).
 
-![用于四种模式的原始示例图，非实屏照片](tools/image.png)
+![海岸灯塔与落日](docs/lighthouse.png)
 
-*原始示例图来自 OSPTEK。实际屏幕通过六色像素组合呈现色彩。*
+*AI 生成的项目封面，非实屏照片。*
 
 ### 适合什么场景
 

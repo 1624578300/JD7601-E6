@@ -6,9 +6,9 @@
 
 Display a 720 × 480 image on a 3.7-inch OSPTEK EPD037A02 with an STM32G070CBT6. The host prepares the picture. The MCU decodes eight rows at a time into a 2,880-byte transfer buffer. This keeps a six-color image and the demo firmware within 128 KiB of flash.
 
-![Original OSPTEK sample artwork used for the demo](tools/image.png)
+![Lighthouse at sunset](docs/lighthouse.png)
 
-*Source artwork from OSPTEK. The physical panel approximates these colors with six inks.*
+*AI-generated cover illustration. The panel output will differ.*
 
 ## Choose a mode
 
