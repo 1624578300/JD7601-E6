@@ -1,0 +1,11 @@
+build_*/
+rv32/
+__pycache__/
+*.pyc
+*.log
+*.o
+*.elf
+*.map
+*.lst
+.vscode/
+tools/input.rgb
