@@ -1,5 +1,7 @@
 # JD7601 E6 · Six-color e-paper photo frame
 
+> **AI disclosure** — AI (OpenAI Codex) generated the custom code in this project. OSPTEK reference code and sample artwork, ST drivers, and CMSIS components retain their original credits and licenses.
+
 [中文](README.md) · **English**
 
 Display a 720 × 480 image on a 3.7-inch OSPTEK EPD037A02 with an STM32G070CBT6. The host prepares the picture. The MCU decodes eight rows at a time into a 2,880-byte transfer buffer. This keeps a six-color image and the demo firmware within 128 KiB of flash.
